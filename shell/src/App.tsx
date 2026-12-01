@@ -1,26 +1,50 @@
+
 import { lazy, Suspense } from 'react'
+
+import {
+  Navigate,
+  Route,
+  Routes,
+} from 'react-router-dom'
+
+import AppLayout from './components/AppLayout'
 
 const Dashboard = lazy(
   () => import('dashboard/Dashboard')
 )
-const DashboradStats = lazy(
-  () => import('dashboard/DashboradStats')
+const UserList = lazy(
+  () => import('user/UserList')
 )
 
 function App() {
   return (
-    <main>
-      <h1>MicroFront Admin</h1>
+    <Routes>
+      <Route element={<AppLayout />}>
+        <Route
+          path="/"
+          element={<Navigate to="/dashboard" replace />}
+        />
 
-      <p>Welcome to the Shell application.</p>
+        <Route
+          path="/dashboard"
+          element={
+            <Suspense fallback={<p>Loading Dashboard...</p>}>
+              <Dashboard />
+            </Suspense>
+          }
+        />
 
-      <hr />
+        <Route
+          path="/users"
+          element={<Suspense fallback="Loading..."><UserList/></Suspense>}
+        />
+      </Route>
 
-      <Suspense fallback={<p>Loading Dashboard...</p>}>
-        <Dashboard />
-        <DashboradStats/>
-      </Suspense>
-    </main>
+      <Route
+        path="*"
+        element={<h1>404 - Page not found</h1>}
+      />
+    </Routes>
   )
 }
 

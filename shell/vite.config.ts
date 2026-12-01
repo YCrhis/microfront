@@ -16,6 +16,13 @@ export default defineConfig({
           entryGlobalName: 'dashboard',
           shareScope: 'default',
         },
+        user: {
+          type: 'module',
+          name: 'user',
+          entry: 'http://localhost:5002/remoteEntry.js',
+          entryGlobalName: 'user',
+          shareScope: 'default',
+        },
       },
 
       shared: {

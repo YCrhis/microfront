@@ -14,3 +14,12 @@ declare module 'dashboard/DashboradStats' {
 
   export default DashboradStats
 }
+
+
+declare module 'user/UserList' {
+  import type { ComponentType } from 'react'
+
+  const UserList: ComponentType
+
+  export default UserList
+}

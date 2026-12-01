@@ -1,0 +1,10 @@
+{
+  "latestErrorEvent": {
+    "code": "TYPE-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Program Files\\\\\\\\nodejs\\\\\\\\node.exe\\\" D:\\\\projects\\\\microfront-admin\\\\users\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project D:\\\\projects\\\\microfront-admin\\\\users\\\\node_modules\\\\.federation\\\\tsconfig.cf79c03c06a4b21ece23f467430a097b.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "args": {
+      "cmd": "\"C:\\\\Program Files\\\\nodejs\\\\node.exe\" D:\\projects\\microfront-admin\\users\\node_modules\\typescript\\bin\\tsc --project D:\\projects\\microfront-admin\\users\\node_modules\\.federation\\tsconfig.cf79c03c06a4b21ece23f467430a097b.json"
+    },
+    "timestamp": 1796168104038
+  }
+}
