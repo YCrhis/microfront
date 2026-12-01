@@ -1,9 +1,25 @@
+import { lazy, Suspense } from 'react'
+
+const Dashboard = lazy(
+  () => import('dashboard/Dashboard')
+)
+const DashboradStats = lazy(
+  () => import('dashboard/DashboradStats')
+)
+
 function App() {
   return (
     <main>
       <h1>MicroFront Admin</h1>
-      <p>Shell Application</p>
-      <p>Responsible for the main application layout.</p>
+
+      <p>Welcome to the Shell application.</p>
+
+      <hr />
+
+      <Suspense fallback={<p>Loading Dashboard...</p>}>
+        <Dashboard />
+        <DashboradStats/>
+      </Suspense>
     </main>
   )
 }

@@ -1,9 +1,10 @@
+import Dashboard from "./components/Dashboard"
+
 function App() {
   return (
     <main>
-      <h1>Dashboard</h1>
-      <p>Dashboard Micro Frontend</p>
-      <p>Responsible for dashboard functionality.</p>
+      <h1>Dashboard standalone application</h1>
+      <Dashboard />
     </main>
   )
 }
