@@ -16,6 +16,12 @@ const UserList = lazy(
   () => import('user/UserList')
 )
 
+const currentUser = {
+  id: '123',
+  name: 'John Crhis',
+  department: 'IT',
+}
+
 function App() {
   return (
     <Routes>
@@ -29,7 +35,7 @@ function App() {
           path="/dashboard"
           element={
             <Suspense fallback={<p>Loading Dashboard...</p>}>
-              <Dashboard />
+              <Dashboard user={currentUser}/>
             </Suspense>
           }
         />

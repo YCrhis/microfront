@@ -1,25 +1,31 @@
-declare module 'dashboard/Dashboard' {
-  import type { ComponentType } from 'react'
+declare module "dashboard/Dashboard" {
+  import type { ComponentType } from "react";
 
-  const Dashboard: ComponentType
+  type DashboardProps = {
+    user: {
+      id: string;
+      name: string;
+      department: string;
+    };
+  };
 
-  export default Dashboard
+  const Dashboard: ComponentType<DashboardProps>;
+
+  export default Dashboard;
 }
 
+declare module "dashboard/DashboradStats" {
+  import type { ComponentType } from "react";
 
-declare module 'dashboard/DashboradStats' {
-  import type { ComponentType } from 'react'
+  const DashboradStats: ComponentType;
 
-  const DashboradStats: ComponentType
-
-  export default DashboradStats
+  export default DashboradStats;
 }
 
+declare module "user/UserList" {
+  import type { ComponentType } from "react";
 
-declare module 'user/UserList' {
-  import type { ComponentType } from 'react'
+  const UserList: ComponentType;
 
-  const UserList: ComponentType
-
-  export default UserList
+  export default UserList;
 }
